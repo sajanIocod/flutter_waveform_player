@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.1
+
+- Shortened package description to meet pub.dev length requirements.
+- Widened `just_audio` constraint to support latest stable (`>=0.9.43 <0.11.0`).
+
 ## 0.1.0
 
 ### 🎉 Initial Release

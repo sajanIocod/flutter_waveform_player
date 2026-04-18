@@ -1,6 +1,6 @@
 name: flutter_waveform_player
-description: "A self-contained Flutter waveform audio player widget. Provide a local or network audio URL — it handles downloading, real waveform extraction via FFmpeg, caching, playback, seek gestures, and a fully customisable interactive UI."
-version: 0.1.0
+description: "A Flutter waveform audio player widget with built-in downloading, FFmpeg waveform extraction, caching, playback, seek gestures, and customisable UI."
+version: 0.1.1
 homepage: https://github.com/sajanIocod/flutter_waveform_player
 repository: https://github.com/sajanIocod/flutter_waveform_player
 issue_tracker: https://github.com/sajanIocod/flutter_waveform_player/issues
@@ -23,7 +23,7 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  just_audio: ^0.9.43
+  just_audio: ">=0.9.43 <0.11.0"
   dio: ^5.7.0
   path_provider: ^2.1.5
   ffmpeg_kit_flutter_new: ^4.1.0
